@@ -5,10 +5,8 @@ java project
 <!-- docs:contributing:1b4cb787 -->
 ## Contributing
 
-The project follows the usual fork and pull request workflow.
+Contributions are welcome; small, well described changes are easiest to review.
 
-java project
-
-- Describe how the change was tested.
-- Fork the repository and create a topic branch.
+- Add a short note about the change in the description.
+- Keep pull requests small enough to review in one pass.
 <!-- /docs:contributing:1b4cb787 -->
